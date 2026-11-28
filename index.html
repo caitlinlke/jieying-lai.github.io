@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lai Jie Ying — Software Engineer &amp; Full-Stack Architect</title>
+  <meta
+    name="description"
+    content="Portfolio of Lai Jie Ying — Software Engineer & Full-Stack Developer crafting resilient architectures, explainable AI platforms, and cinematic web experiences."
+  />
+  <meta property="og:title" content="Lai Jie Ying — Software Engineer & Full-Stack Architect" />
+  <meta
+    property="og:description"
+    content="Where rigorous systems architecture meets cinematic craft. Explore selected works, engineering capabilities, and journey."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#060608" />
+
+  <!-- Editorial Luxury Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=JetBrains+Mono:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Minimal Gold Monogram Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23060608'/%3E%3Crect x='3' y='3' width='58' height='58' rx='9' fill='none' stroke='%23D8B878' stroke-opacity='0.55' stroke-width='1.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='26' fill='%23D8B878' letter-spacing='2'%3EJY%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Cinematic Opening Curtain -->
+  <div id="curtain" class="curtain" aria-hidden="true">
+    <div class="curtain-inner">
+      <div class="curtain-monogram">JY</div>
+      <div class="curtain-meta">LAI JIE YING · PORTFOLIO EDITION</div>
+      <div class="curtain-track">
+        <div class="curtain-fill" id="curtain-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Celestial Light-Field & Gold Dust Canvas -->
+  <canvas id="atelier-canvas" aria-hidden="true"></canvas>
+
+  <!-- Film Grain & Atmospheric Vignette -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="vignette-overlay" aria-hidden="true"></div>
+
+  <!-- Custom Magnetic Cursor -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Hairline -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Floating Architectural Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Lai Jie Ying Home">
+        <span class="brand-monogram" id="nav-monogram">JY</span>
+        <span class="brand-divider"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="nav-name">Lai Jie Ying</span>
+          <span class="brand-sub" id="nav-clock">MYT · --:--</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#philosophy" class="nav-link">Philosophy</a>
+        <a href="#works" class="nav-link">Selected Works</a>
+        <a href="#capabilities" class="nav-link">Capabilities</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cmd-trigger magnetic"
+          id="open-cmd"
+          aria-label="Open Command Palette"
+          title="Command Palette (Ctrl+K)"
+        >
+          <span class="cmd-dot"></span>
+          <span>Index</span>
+          <kbd>⌘K</kbd>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <a href="#philosophy" class="mobile-link"><span>01</span> Philosophy</a>
+      <a href="#works" class="mobile-link"><span>02</span> Selected Works</a>
+      <a href="#capabilities" class="mobile-link"><span>03</span> Capabilities</a>
+      <a href="#journey" class="mobile-link"><span>04</span> Journey</a>
+      <a href="#contact" class="mobile-link"><span>05</span> Contact</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ====================================================================
+         01. MONUMENTAL HERO SECTION
+         ==================================================================== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-backdrop">
+        <img
+          src="assets/hero-sculpture.jpg"
+          alt=""
+          class="hero-artwork"
+          id="hero-artwork"
+          onerror="this.style.opacity='0'"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-eyebrow reveal">
+          <span class="pulse-gold"></span>
+          <span id="hero-status">Open to Software Engineering &amp; Full-Stack Roles</span>
+        </div>
+
+        <h1 class="hero-title reveal" id="hero-title">
+          <span class="hero-line">Engineering <em class="gold-italic">Timeless</em></span>
+          <span class="hero-line">Digital Systems.</span>
+        </h1>
+
+        <div class="hero-grid reveal">
+          <p class="hero-subcopy" id="hero-subcopy"></p>
+
+          <div class="hero-cta-group">
+            <a href="#works" class="btn btn-gold magnetic">
+              <span>Explore Selected Works</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M7 17L17 7M17 7H8M17 7V16" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost magnetic">
+              <span>Initiate Conversation</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Architectural Metrics Strip -->
+        <div class="hero-metrics reveal" id="hero-metrics"></div>
+
+        <a href="#philosophy" class="scroll-cue" aria-label="Scroll to Philosophy">
+          <span class="scroll-cue-label">Scroll to Explore</span>
+          <span class="scroll-cue-line"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02. EDITORIAL PHILOSOPHY / MANIFESTO
+         ==================================================================== -->
+    <section id="philosophy" class="section philosophy-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / MANIFESTO</span>
+          <span class="section-rule"></span>
+          <span class="section-tag" id="philosophy-eyebrow">Engineering Philosophy</span>
+        </div>
+
+        <blockquote class="manifesto-quote reveal" id="philosophy-statement"></blockquote>
+
+        <div class="pillars-grid" id="pillars-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03. SELECTED WORKS — GRAND EDITORIAL SHOWCASE
+         ==================================================================== -->
+    <section id="works" class="section works-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / ARCHIVE</span>
+          <span class="section-rule"></span>
+          <span class="section-tag">Selected Works</span>
+        </div>
+
+        <div class="works-intro reveal">
+          <div>
+            <h2 class="section-title">Flagship <em class="gold-italic">Systems</em> &amp; Craft</h2>
+            <p class="section-lead">
+              A curated dossier of full-stack platforms, AI intelligence engines, modular architectures, and interactive light experiments.
+            </p>
+          </div>
+
+          <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by category">
+            <!-- Injected by app.js -->
+          </div>
+        </div>
+
+        <div class="works-list" id="works-list">
+          <!-- Monumental Case Study Cards injected by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04. CAPABILITIES & ARCHITECTURE BLUEPRINT
+         ==================================================================== -->
+    <section id="capabilities" class="section capabilities-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 / DISCIPLINES</span>
+          <span class="section-rule"></span>
+          <span class="section-tag">Technical Mastery</span>
+        </div>
+
+        <div class="capabilities-top reveal">
+          <h2 class="section-title">End-to-End <em class="gold-italic">Engineering</em> Spectrum</h2>
+          <p class="section-lead">
+            Bridging expressive frontend choreography, disciplined backend design, and explainable AI pipelines into cohesive products.
+          </p>
+        </div>
+
+        <!-- Architectural Blueprint SVG Diagram -->
+        <div class="blueprint-panel reveal">
+          <div class="blueprint-meta">
+            <span>SYSTEM TOPOLOGY · FULL-STACK BLUEPRINT</span>
+            <span>LATENCY-CONSCIOUS · MODULAR · SCALABLE</span>
+          </div>
+          <svg class="blueprint-svg" viewBox="0 0 1000 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Full-Stack Architecture Blueprint connecting Experience Layer, Application Core, Intelligence Layer, and Data Foundation">
+            <defs>
+              <linearGradient id="goldLine" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D8B878" stop-opacity="0.15" />
+                <stop offset="50%" stop-color="#F1D79C" stop-opacity="0.75" />
+                <stop offset="100%" stop-color="#D8B878" stop-opacity="0.15" />
+              </linearGradient>
+            </defs>
+            <!-- Connecting Hairlines -->
+            <line x1="125" y1="105" x2="875" y2="105" stroke="url(#goldLine)" stroke-width="1" stroke-dasharray="4 6" />
+            <circle class="signal-dot" r="3.5" fill="#F1D79C">
+              <animateMotion dur="5s" repeatCount="indefinite" path="M 125 105 L 875 105" />
+            </circle>
+
+            <!-- Node 1 -->
+            <g transform="translate(20, 35)">
+              <rect width="210" height="140" rx="8" fill="#0B0B10" stroke="rgba(216,184,120,0.32)" />
+              <text x="20" y="34" fill="#D8B878" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.8">01 · EXPERIENCE</text>
+              <text x="20" y="68" fill="#F4EFE6" font-family="Cormorant Garamond, serif" font-size="21">Interface &amp; Motion</text>
+              <text x="20" y="96" fill="#9E9990" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">React · TypeScript · Canvas</text>
+              <text x="20" y="116" fill="#9E9990" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">60fps UI &amp; Design Systems</text>
+            </g>
+
+            <!-- Node 2 -->
+            <g transform="translate(270, 35)">
+              <rect width="210" height="140" rx="8" fill="#0B0B10" stroke="rgba(216,184,120,0.32)" />
+              <text x="20" y="34" fill="#D8B878" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.8">02 · ORCHESTRATION</text>
+              <text x="20" y="68" fill="#F4EFE6" font-family="Cormorant Garamond, serif" font-size="21">API &amp; Domain Core</text>
+              <text x="20" y="96" fill="#9E9990" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">Node.js · Python · Java MVC</text>
+              <text x="20" y="116" fill="#9E9990" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">RBAC · Clean Boundaries</text>
+            </g>
+
+            <!-- Node 3 -->
+            <g transform="translate(520, 35)">
+              <rect width="210" height="140" rx="8" fill="#0B0B10" stroke="rgba(216,184,120,0.32)" />
+              <text x="20" y="34" fill="#D8B878" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.8">03 · INTELLIGENCE</text>
+              <text x="20" y="68" fill="#F4EFE6" font-family="Cormorant Garamond, serif" font-size="24">AI &amp; Analytics</text>
+              <text x="20" y="96" fill="#9E9990" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">Explainable ML · Pipelines</text>
+              <text x="20" y="116" fill="#9E9990" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">Skill Matching &amp; Insights</text>
+            </g>
+
+            <!-- Node 4 -->
+            <g transform="translate(770, 35)">
+              <rect width="210" height="140" rx="8" fill="#0B0B10" stroke="rgba(216,184,120,0.32)" />
+              <text x="20" y="34" fill="#D8B878" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.8">04 · FOUNDATION</text>
+              <text x="20" y="68" fill="#F4EFE6" font-family="Cormorant Garamond, serif" font-size="24">Data &amp; Delivery</text>
+              <text x="20" y="96" fill="#9E9990" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">SQL · GitHub CI · Cloud</text>
+              <text x="20" y="116" fill="#9E9990" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">Reliable Production Ops</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="capabilities-grid" id="capabilities-grid">
+          <!-- Injected by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         05. JOURNEY & LEDGER TIMELINE
+         ==================================================================== -->
+    <section id="journey" class="section journey-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">04 / CHRONICLE</span>
+          <span class="section-rule"></span>
+          <span class="section-tag">Experience &amp; Education</span>
+        </div>
+
+        <div class="journey-layout">
+          <div class="journey-aside reveal">
+            <h2 class="section-title">Path of <em class="gold-italic">Craft</em> &amp; Leadership</h2>
+            <p class="section-lead">
+              From leading AI workforce platforms to building modular clinical software and developer community programs.
+            </p>
+            <div class="aside-card">
+              <div class="aside-card-label">CURRENTLY BASED IN</div>
+              <div class="aside-card-value" id="aside-location">Malaysia</div>
+              <div class="aside-card-sub" id="aside-university">Universiti Tunku Abdul Rahman (UTAR)</div>
+            </div>
+          </div>
+
+          <div class="journey-ledger" id="journey-ledger">
+            <!-- Injected by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         06. GRAND CONTACT & COLLABORATION FINALE
+         ==================================================================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-frame reveal">
+          <div class="contact-eyebrow">05 / INITIATE DIALOGUE</div>
+          <h2 class="contact-headline">
+            Let’s build something <em class="gold-italic">extraordinary.</em>
+          </h2>
+          <p class="contact-copy">
+            Whether you are hiring for a Software Engineering role, architecting a new product, or collaborating on high-impact AI &amp; web systems—I would love to connect.
+          </p>
+
+          <div class="contact-actions">
+            <a id="contact-email-btn" href="mailto:jieying.lai@example.com" class="btn btn-gold btn-lg magnetic">
+              <span>Send an Email</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M7 17L17 7M17 7H8M17 7V16" />
+              </svg>
+            </a>
+
+            <button type="button" id="copy-email-btn" class="btn btn-ghost btn-lg magnetic">
+              <span id="copy-email-label">Copy Email Address</span>
+            </button>
+          </div>
+
+          <div class="contact-links" id="contact-links">
+            <!-- Social links injected by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Luxury Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-monogram">JY</span>
+        <span>&copy; <span id="footer-year">2026</span> <span id="footer-name">Lai Jie Ying</span>. Crafted with precision.</span>
+      </div>
+      <div class="footer-right">
+        <button type="button" class="footer-util" id="toggle-ambient">Ambient Motion: On</button>
+        <span class="footer-sep">·</span>
+        <a href="#top" class="footer-util">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       INTERACTIVE CASE STUDY MODAL
+       ==================================================================== -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <article class="modal-sheet">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close Case Study">
+        <span>ESC</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div id="modal-body" class="modal-body">
+        <!-- Populated dynamically -->
+      </div>
+    </article>
+  </div>
+
+  <!-- ====================================================================
+       ⌘K INTERACTIVE COMMAND PALETTE
+       ==================================================================== -->
+  <div class="cmd-overlay" id="cmd-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Command Palette">
+    <div class="cmd-backdrop" id="cmd-backdrop"></div>
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20l-3.5-3.5" />
+        </svg>
+        <input
+          type="text"
+          id="cmd-input"
+          class="cmd-input"
+          placeholder="Jump to section, open a case study, or copy email..."
+          autocomplete="off"
+        />
+        <kbd>ESC</kbd>
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+      <div class="cmd-footer">
+        <span>↑↓ Navigate</span>
+        <span>↵ Execute</span>
+        <span>ESC Dismiss</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tactile Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
